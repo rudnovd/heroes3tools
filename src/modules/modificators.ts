@@ -230,7 +230,9 @@ export const Modificators = {
       let bonus = 0.1 * hero.skills.offense
 
       if (hero.specialtySkill && hero.specialtySkill === SecondarySkills.Offense) {
-        bonus = bonus * levelBonus > 1.92 ? 1.92 : bonus * levelBonus
+        bonus = bonus * levelBonus > 1.92
+          ? 1.92
+          : bonus * levelBonus
       }
       damageBonus += bonus
     }
@@ -239,7 +241,9 @@ export const Modificators = {
       let bonus = 0.05 * hero.skills.armorer
 
       if (hero.specialtySkill && hero.specialtySkill === SecondarySkills.Armorer) {
-        bonus = bonus * levelBonus > 0.7 ? 0.7 : bonus * levelBonus
+        bonus = bonus * levelBonus > 0.7
+          ? 0.7
+          : bonus * levelBonus
       }
       defenseBonus += bonus
     }
@@ -257,7 +261,9 @@ export const Modificators = {
       }
 
       if (hero.specialtySkill && hero.specialtySkill === SecondarySkills.Archery) {
-        bonus = bonus * levelBonus > 3.2 ? 3.2 : bonus * levelBonus
+        bonus = bonus * levelBonus > 3.2
+          ? 3.2
+          : bonus * levelBonus
       }
       damageBonus += bonus
     }

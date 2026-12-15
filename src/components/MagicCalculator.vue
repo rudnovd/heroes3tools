@@ -191,7 +191,14 @@ const skills = computed(() => {
     SecondarySkills.WaterMagic,
     SecondarySkills.Interference,
   ]
-  const skillsNames: Array<SpellSkills> = ['air', 'earth', 'fire', 'sorcery', 'water', 'interference']
+  const skillsNames: Array<SpellSkills> = [
+    'air',
+    'earth',
+    'fire',
+    'sorcery',
+    'water',
+    'interference',
+  ]
   store.skills
     .filter(skill => magicSkillsIds.includes(skill.id))
     .forEach((skill, index) => { skills[skillsNames[index]] = skill.name })

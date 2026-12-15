@@ -52,11 +52,15 @@ const route = useRoute('/[[locale]]/magic')
 if (route.meta.head) {
   useHead(
     getHead(route.meta.head),
-    { onRendered() { document.documentElement.dataset.prerenderReady = window.location.pathname } },
+    {
+      onRendered() { document.documentElement.dataset.prerenderReady = window.location.pathname },
+    },
   )
 }
 
-const calculators = ref<Array<Battle>>([new Battle()]) as Ref<Array<Battle>>
+const calculators = ref<Array<Battle>>([
+  new Battle(),
+]) as Ref<Array<Battle>>
 const activeIndex = ref(0)
 
 function addCalculator() {

@@ -5,7 +5,9 @@ export const DEFAULT_LOCALE: Locale = 'en'
 export const AVAILABLE_LOCALES: ReadonlyArray<Locale> = ['en', 'ru']
 export function getAppLocale(): Locale {
   const locale = localStorage.getItem('locale') ?? new Intl.Locale(navigator.language).language
-  return AVAILABLE_LOCALES.includes(locale) ? locale : DEFAULT_LOCALE
+  return AVAILABLE_LOCALES.includes(locale)
+    ? locale
+    : DEFAULT_LOCALE
 }
 export const i18n = createI18n({
   legacy: false,

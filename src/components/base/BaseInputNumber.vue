@@ -36,7 +36,11 @@ const debouncedValue = refDebounced(currentValue, props.debounce)
 
 watch(
   () => props.value,
-  (newValue) => { currentValue.value = Number.isNaN(newValue) ? props.min : newValue },
+  (newValue) => {
+    currentValue.value = Number.isNaN(newValue)
+      ? props.min
+      : newValue
+  },
 )
 
 watch(debouncedValue, () => emit('input', debouncedValue.value))

@@ -147,7 +147,9 @@ function open() {
   if (!opened.value) {
     opened.value = true
     nextTick(() => {
-      const top = selectedIndex ? selectedIndex * Number.parseInt(props.height) : 0
+      const top = selectedIndex
+        ? selectedIndex * Number.parseInt(props.height)
+        : 0
       if (props.virtualScroll)
         virtualScrollContainer.ref.value?.scrollTo({ top })
     })

@@ -2518,7 +2518,12 @@ export const creatures: Array<Creature> = [
     special: {
       nonLiving: true,
       immunity: [Spells.MeteorShower],
-      vulnerablesToSpells: [Spells.Armageddon, Spells.LightningBolt, Spells.ChainLightning, Spells.TitansLightningBolt],
+      vulnerablesToSpells: [
+        Spells.Armageddon,
+        Spells.LightningBolt,
+        Spells.ChainLightning,
+        Spells.TitansLightningBolt,
+      ],
     },
     description:
       'Elemental, Lightning and Armageddon vulnerability, Immune to Meteor Shower, +100% to basic damage to Earth and Magma Elementals',
@@ -2543,7 +2548,12 @@ export const creatures: Array<Creature> = [
     special: {
       nonLiving: true,
       immunity: [Spells.MeteorShower],
-      vulnerablesToSpells: [Spells.Armageddon, Spells.LightningBolt, Spells.ChainLightning, Spells.TitansLightningBolt],
+      vulnerablesToSpells: [
+        Spells.Armageddon,
+        Spells.LightningBolt,
+        Spells.ChainLightning,
+        Spells.TitansLightningBolt,
+      ],
     },
     description:
       'Ranged (24 shots), Elemental, Lightning and Armageddon vulnerability, Immune to Meteor Shower, +100% to basic damage to Earth and Magma Elementals, Casts Protection from Air',
@@ -2669,7 +2679,12 @@ export const creatures: Array<Creature> = [
     special: {
       nonLiving: true,
       vulnerablesToSpells: [Spells.MeteorShower],
-      immunity: [Spells.LightningBolt, Spells.ChainLightning, Spells.Armageddon, Spells.TitansLightningBolt],
+      immunity: [
+        Spells.LightningBolt,
+        Spells.ChainLightning,
+        Spells.Armageddon,
+        Spells.TitansLightningBolt,
+      ],
     },
     description:
       'Elemental, Meteor Shower vulnerability, Lightning and Armageddon immunity, +100% to basic damage to Air and Storm Elementals',
@@ -2694,7 +2709,12 @@ export const creatures: Array<Creature> = [
     special: {
       nonLiving: true,
       vulnerablesToSpells: [Spells.MeteorShower],
-      immunity: [Spells.LightningBolt, Spells.ChainLightning, Spells.Armageddon, Spells.TitansLightningBolt],
+      immunity: [
+        Spells.LightningBolt,
+        Spells.ChainLightning,
+        Spells.Armageddon,
+        Spells.TitansLightningBolt,
+      ],
     },
     description:
       'Elemental, Meteor Shower vulnerability, Lightning and Armageddon immunity, +100% to basic damage to Air and Storm Elementals, Casts Protection from Earth',

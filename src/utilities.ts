@@ -17,7 +17,9 @@ export function getHead({ title, description, image, url }: HeadData): ReactiveH
   const appLocale = getAppLocale()
   return {
     title,
-    titleTemplate: title === 'Heroes 3 tools' ? '%s' : '%s | Heroes 3 tools',
+    titleTemplate: title === 'Heroes 3 tools'
+      ? '%s'
+      : '%s | Heroes 3 tools',
     link: [
       { rel: 'canonical', href: url },
     ],

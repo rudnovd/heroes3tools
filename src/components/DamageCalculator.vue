@@ -177,7 +177,16 @@ const skills = computed(() => {
     SecondarySkills.Artillery,
     SecondarySkills.WaterMagic,
   ]
-  const damageCalculatorSkills: SecondarySkillKey[] = ['air', 'archery', 'armorer', 'artillery', 'earth', 'fire', 'offense', 'water']
+  const damageCalculatorSkills: SecondarySkillKey[] = [
+    'air',
+    'archery',
+    'armorer',
+    'artillery',
+    'earth',
+    'fire',
+    'offense',
+    'water',
+  ]
   const skills: Record<SecondarySkillKey, string> = {} as Record<SecondarySkillKey, string>
   store.skills
     .filter(skill => damageCalculatorSkillsIds.includes(skill.id))
@@ -186,9 +195,18 @@ const skills = computed(() => {
 })
 const effects = computed(() => {
   return [
-    { title: t('components.damageCalculator.effectGroups.attack'), spells: store.attackPositiveEffects },
-    { title: t('components.damageCalculator.effectGroups.defense'), spells: store.defensePositiveEffects },
-    { title: t('components.damageCalculator.effectGroups.weakening'), spells: store.attackNegativeEffects },
+    {
+      title: t('components.damageCalculator.effectGroups.attack'),
+      spells: store.attackPositiveEffects,
+    },
+    {
+      title: t('components.damageCalculator.effectGroups.defense'),
+      spells: store.defensePositiveEffects,
+    },
+    {
+      title: t('components.damageCalculator.effectGroups.weakening'),
+      spells: store.attackNegativeEffects,
+    },
   ]
 })
 

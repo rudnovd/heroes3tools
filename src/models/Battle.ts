@@ -11,7 +11,9 @@ import { Creatures, SecondarySkills, Spells } from './enums'
 export type BattleSide = 'attacker' | 'defender'
 
 export function getOppositeBattleSide(side: BattleSide): BattleSide {
-  return side === 'attacker' ? 'defender' : 'attacker'
+  return side === 'attacker'
+    ? 'defender'
+    : 'attacker'
 }
 
 export interface DamageCalculatorBattleSide {
@@ -357,9 +359,15 @@ export class Battle {
     const averageDamage = Math.floor((minDamage + maxDamage) / 2)
 
     return {
-      minDamage: minDamage > 0 ? minDamage : 1,
-      maxDamage: maxDamage > 0 ? maxDamage : 1,
-      averageDamage: averageDamage > 0 ? averageDamage : 1,
+      minDamage: minDamage > 0
+        ? minDamage
+        : 1,
+      maxDamage: maxDamage > 0
+        ? maxDamage
+        : 1,
+      averageDamage: averageDamage > 0
+        ? averageDamage
+        : 1,
       minKills: Math.floor(minDamage / defender.health),
       maxKills: Math.floor(maxDamage / defender.health),
       averageKills: Math.floor(averageDamage / defender.health),
@@ -403,7 +411,12 @@ export class Battle {
       return true
 
     const warMachines = [Creatures.Ballista, Creatures.Cannon]
-    const warMachinesImmunities = [Spells.Implosion, Spells.Resurrection, Spells.DeathRipple, Spells.DestroyUndead]
+    const warMachinesImmunities = [
+      Spells.Implosion,
+      Spells.Resurrection,
+      Spells.DeathRipple,
+      Spells.DestroyUndead,
+    ]
     if (warMachinesImmunities.includes(spell.id) && warMachines.includes(target.id))
       return true
 
@@ -432,7 +445,9 @@ export class Battle {
 
       if (effects.some((effect: Spell) => effect.element.id === spell.element.id)) {
         const schoolLevel = defender.hero?.skills[spell.element.id] || 0
-        damage -= schoolLevel > 1 ? damage * 0.75 : damage * 0.5
+        damage -= schoolLevel > 1
+          ? damage * 0.75
+          : damage * 0.5
       }
     }
 
@@ -458,7 +473,12 @@ export class Battle {
     }
     else if (spell.id === specialtySpell) {
       let bonus: number
-      if ([Spells.MeteorShower, Spells.ChainLightning, Spells.Resurrection, Spells.AnimateDead].includes(spell.id)) {
+      if ([
+        Spells.MeteorShower,
+        Spells.ChainLightning,
+        Spells.Resurrection,
+        Spells.AnimateDead,
+      ].includes(spell.id)) {
         bonus = Math.floor(initiator.hero.level / target.level) * 0.05
       }
       else {

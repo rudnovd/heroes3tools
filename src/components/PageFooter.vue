@@ -95,7 +95,9 @@ async function changeLocale(event: Event) {
 }
 const { VITE_APP_VERSION } = import.meta.env
 const appVersion = computed(() => `${t('components.pageFooter.appVersion')}: ${VITE_APP_VERSION}`)
-const hotaChangelogLink = `https://download.h3hota.com/upd/changelogs/${selectedLocale.value === 'ru' ? 'rus' : 'eng'}.txt`
+const hotaChangelogLink = `https://download.h3hota.com/upd/changelogs/${selectedLocale.value === 'ru'
+  ? 'rus'
+  : 'eng'}.txt`
 </script>
 
 <style>
